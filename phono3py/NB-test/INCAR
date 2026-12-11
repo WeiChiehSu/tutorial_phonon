@@ -1,0 +1,10 @@
+phono3py
+PREC = Accurate
+IBRION = -1
+ENCUT = 500
+EDIFF = 1.0e-08
+ISMEAR = 0 
+SIGMA = 0.01
+LREAL = .FALSE.
+LWAVE = .FALSE.
+LCHARG = .FALSE.
