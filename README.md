@@ -93,3 +93,13 @@ The list of phonopy version at [list_phonopy](https://github.com/WeiChiehSu/tuto
 
 If you have some problem from installing phonopy, you can see: [problem.txt](https://github.com/WeiChiehSu/tutorial_phonon/blob/main/problem.txt)
 
+
+## Phono3py – Learning Notes and Test Calculations
+
+These notes are based on the official Phono3py documentation and have been translated and adapted into Chinese for personal learning purposes.
+
+I reproduced the silicon tutorial and performed an additional exploratory calculation for niobium (Nb) to gain practical experience with second- and third-order force constants and lattice thermal conductivity calculations.
+
+These calculations are intended for learning and testing rather than original research.
+
+Official documentation: https://phonopy.github.io/phono3py/
